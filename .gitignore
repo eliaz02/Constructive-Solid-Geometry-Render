@@ -1,0 +1,32 @@
+# Build directories
+build/
+out/
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CMakeSettings.json
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.sln
+
+# Visual Studio
+.vs/
+
+# Compiled outputs
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.lib
+*.dll
+*.exp
+
+# Scripts not meant for the repo
+segmented_git_add-commit-push.ps1
+
+# OS files
+.DS_Store
+Thumbs.db
